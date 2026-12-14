@@ -1,0 +1,6 @@
+{
+  "name": "Valence ML — Model Validation & Regularization Suite",
+  "description": "Interactive neural network validation workbench for diagnosing overfitting and comparing Dropout, L2 Weight Decay, and Early Stopping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
